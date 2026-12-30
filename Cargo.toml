@@ -111,3 +111,9 @@ panic = "abort"
 # [patch.crates-io]
 # calloop = { git = "https://github.com/zed-industries/calloop", rev = "3759371fee14c40066d64777e2a36b6ffcc22590" }
 # khronos-egl = { git = "https://github.com/zed-industries/khronos-egl", rev = "42214b36347b108fd9630ca6254b96dde59e04fe" }
+
+# GPUI 0.3.0 的 DropGuard / trim_prefix 兼容补丁，支持系统 Rust 1.99.1。
+[patch.crates-io]
+gpui = { path = "vendor/gpui" }
+gpui-macros = { path = "vendor/gpui-macros" }
+gpui_platform_linux = { path = "vendor/gpui_platform_linux" }
